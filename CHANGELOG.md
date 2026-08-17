@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.5.0](https://github.com/Kritt-ai/open-kritt/compare/v1.4.1...v1.5.0) (2026-08-17)
+
+
+### Features
+
+* added post-scripts re-runs ([0a44d0c](https://github.com/Kritt-ai/open-kritt/commit/0a44d0c43e37d9ac5cfe10307ed84ba03f60ff52))
+* attach workflow context as workspace files ([a06b1ee](https://github.com/Kritt-ai/open-kritt/commit/a06b1ee503cc9d4d4a632c7bb709da7d2644b405))
+* attach workflow context as workspace files ([52ade8d](https://github.com/Kritt-ai/open-kritt/commit/52ade8d1dbb6792715175e464e350cb7267f8010))
+* deduplicate step 3 candidates ([aceb53f](https://github.com/Kritt-ai/open-kritt/commit/aceb53f6466eb2153d606959163536b88c7a763b))
+
 ## [1.4.1](https://github.com/Kritt-ai/open-kritt/compare/v1.4.0...v1.4.1) (2026-08-16)
 
 
